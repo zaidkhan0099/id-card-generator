@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ID Card Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1> SAYLANI ID Card Generator</h1>
+
+
+        <div class="form-box">
+            <input type="text" id="name" placeholder="Full Name">
+            <input type="text" id="idno" placeholder="ID Number">
+
+            <select id="branch">
+                <option value="">Select Branch</option>
+                <option>ZAITOON ASHRAF IT PARK</option>
+                <option>HEAD OFFICE BAHADURABAD</option>
+                <option>GULSHAN CAMPUS</option>
+                <option>PAPOSH CAMPUS</option>
+            </select>
+
+            <select id="course">
+                <option value="">Select Course</option>
+                <option>Web Development</option>
+                <option>Graphic Designing</option>
+                <option>App Development</option>
+            </select>
+
+            <input type="text" id="role" placeholder="Role">
+            <input type="text" id="phone" placeholder="Phone Number">
+            <input type="email" id="email" placeholder="Email">
+            <input type="text" id="blood" placeholder="Blood Group">
+            <input type="file" id="photo" accept="image/*">
+
+
+            <button type="button" onclick="generateCard()"> Click And Generate ID Card</button>
+
+        </div>
+
+
+
+
+
+
+
+        <div class="id-card" id="card">
+            <div class="card-top">
+                <img id="card-img">
+                <h2 id="card-name"></h2>
+                <p id="card-role"></p>
+            </div>
+
+            <div class="card-bottom">
+                <p><b>ID:</b> <span id="card-id"></span></p>
+                <p><b>Branch:</b> <span id="card-branch"></span></p>
+                <p><b>Course:</b> <span id="card-course"></span></p>
+                <p><b>Phone:</b> <span id="card-phone"></span></p>
+                <p><b>Email:</b> <span id="card-email"></span></p>
+                <p><b>Blood:</b> <span id="card-blood"></span></p>
+            </div>
+        </div>
+    </div>
+
+
+</body>
+<script src="script.js"></script>
+
+</html>

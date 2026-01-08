@@ -1,0 +1,150 @@
+*{
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    
+    background: linear-gradient(-45deg, #4facfe, #00f2fe, #0d2535, #6472de);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+}
+
+
+.container{
+    background: #fff;
+    width: 100%;
+    max-width: 450px;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+    animation: fadeIn 0.8s ease;
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Form */
+.form-box input,
+.form-box button{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.form-box input:focus{
+    outline: none;
+    border-color: #4facfe;
+}
+
+button{
+    background: linear-gradient(135deg,#28a745,#20c997);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+button:hover{
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+
+.id-card{
+    display: none;
+    margin-top: 25px;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    animation: slideUp 0.6s ease;
+}
+
+.card-top{
+    background: linear-gradient(135deg,#007bff,#00c6ff);
+    text-align: center;
+    padding: 20px;
+    color: #fff;
+}
+
+.card-top img{
+    width: 110px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 3px solid #fff;
+    margin-bottom: 10px;
+}
+
+.card-top h2{
+    margin: 6px 0;
+}
+
+.card-top p{
+    font-size: 14px;
+}
+
+.card-bottom{
+    background: #f8f9fa;
+    padding: 15px;
+}
+
+.card-bottom p{
+    font-size: 14px;
+    margin: 6px 0;
+}
+
+select{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    background: #fff;
+}
+
+select:focus{
+    outline: none;
+    border-color: #4facfe;
+}
+
+@keyframes slideUp{
+    from{
+        transform: translateY(40px);
+        opacity: 0;
+    }
+    to{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+
+@media (max-width: 480px){
+    .container{
+        padding: 18px;
+    }
+
+    .card-top img{
+        width: 90px;
+        height: 110px;
+    }
+}

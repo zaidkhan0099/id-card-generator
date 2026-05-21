@@ -11,12 +11,16 @@
 <body>
 
     <div class="container">
-        <h1> SAYLANI ID Card Generator</h1>
+        <img src="/image/smit.png" alt="Saylani Logo" class="logo">
+        <h1>SMIT ID-Card Generator</h1>
 
 
         <div class="form-box">
             <input type="text" id="name" placeholder="Full Name">
-            <input type="text" id="idno" placeholder="ID Number">
+
+            <input type="text" id="cnic" placeholder="Cnic">
+
+            <!-- <input type="text" id="idno" placeholder="ID Number"> -->
 
             <select id="branch">
                 <option value="">Select Branch</option>
@@ -26,6 +30,10 @@
                 <option>PAPOSH CAMPUS</option>
             </select>
 
+
+
+            </select>
+
             <select id="course">
                 <option value="">Select Course</option>
                 <option>Web Development</option>
@@ -33,10 +41,16 @@
                 <option>App Development</option>
             </select>
 
-            <input type="text" id="role" placeholder="Role">
-            <input type="text" id="phone" placeholder="Phone Number">
+            <select id="timing">
+                <option value="">Select Timing</option>
+                <option>Morning</option>
+                <option>Afternoon</option>
+                <option>Evening</option>
+            </select>
+
+            <!-- <input type="text" id="role" placeholder="Role"> -->
+            <!-- <input type="text" id="phone" placeholder="Phone Number"> -->
             <input type="email" id="email" placeholder="Email">
-            <input type="text" id="blood" placeholder="Blood Group">
             <input type="file" id="photo" accept="image/*">
 
 
@@ -52,24 +66,35 @@
 
         <div class="id-card" id="card">
             <div class="card-top">
-                <img id="card-img">
+                <h2 id="card-title">SMIT ID Card</h2>
+
+                <img id="card-img" class="card-pic">
                 <h2 id="card-name"></h2>
                 <p id="card-role"></p>
             </div>
 
             <div class="card-bottom">
-                <p><b>ID:</b> <span id="card-id"></span></p>
+                <!-- <p><b>ID:</b> <span id="card-id"></span></p> -->
+
                 <p><b>Branch:</b> <span id="card-branch"></span></p>
                 <p><b>Course:</b> <span id="card-course"></span></p>
-                <p><b>Phone:</b> <span id="card-phone"></span></p>
+                <!-- <p><b>Phone:</b> <span id="card-phone"></span></p> -->
                 <p><b>Email:</b> <span id="card-email"></span></p>
-                <p><b>Blood:</b> <span id="card-blood"></span></p>
+                <p><b>Cnic:</b> <span id="card-cnic"></span></p>
+                <p><b>Timing:</b> <span id="card-time"></span></p>
             </div>
         </div>
     </div>
 
 
+
+    <footer>
+        <p>&copy; 2024 SMIT. All rights reserved.</p>
+        <p>&copy;Made by Zaid Akbar.</p>
+    </footer>
 </body>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
 <script src="script.js"></script>
 
 </html>
